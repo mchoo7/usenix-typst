@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text">
+  <info>
+    <title>USENIX example (BibTeX plain book and proceedings entries)</title>
+    <id>http://www.zotero.org/styles/usenix-example-plain</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+  </info>
+  <citation collapse="citation-number">
+    <sort><key variable="citation-number"/></sort>
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+  <bibliography second-field-align="flush">
+    <sort><key variable="author"/><key variable="issued"/><key variable="title"/></sort>
+    <layout suffix=".">
+      <text variable="citation-number" prefix="[" suffix="]"/>
+      <group delimiter=". ">
+        <names variable="author"><name and="text"/></names>
+        <choose>
+          <if type="book"><text variable="title" font-style="italic"/></if>
+          <else><text variable="title"/></else>
+        </choose>
+        <group delimiter=", ">
+          <text variable="container-title" prefix="In " font-style="italic"/>
+          <text variable="publisher"/>
+          <text variable="edition" suffix=" edition"/>
+          <text variable="page" prefix="pages "/>
+          <date variable="issued"><date-part name="year"/></date>
+        </group>
+        <text variable="URL"/>
+      </group>
+    </layout>
+  </bibliography>
+</style>
